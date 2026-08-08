@@ -1,0 +1,95 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background: linear-gradient(183deg, #6488b2, #62d553);
+}
+
+header {
+    /* background-color: rgb(188, 146, 227); */
+    padding: 12px;
+    font-size: x-large;
+    text-align: center;
+    color: chartreuse;
+    text-decoration: underline;
+    word-spacing: 6px;
+    background: linear-gradient(180deg, #d345d3, #452345);
+}
+
+#first {
+    border: 2px solid rgb(244, 244, 120);
+    border-radius: 13px;
+    margin: 23px;
+    padding: 18px;
+    font-weight: bold;
+    word-spacing: 6px;
+    font-size: large;
+    /* background-color: rgb(226, 205, 85); */
+    background: linear-gradient(3deg, yellow, white);
+    box-shadow: 0px 11px 11px rgba(36, 97, 11, 0.3);
+    transition: box-shadow 1s;
+}
+
+#first:hover {
+    box-shadow: 8px 14px 12px rgb(173, 173, 75);
+    transition: box-shadow 1s;
+}
+
+#second {
+    border: 2px solid rgb(231, 186, 186);
+    border-radius: 13px;
+    margin: 23px;
+    padding: 18px;
+    font-weight: bold;
+    word-spacing: 6px;
+    font-size: large;
+    /* background-color: rgb(218, 202, 202); */
+    background: linear-gradient(3deg, silver, white);
+    box-shadow: 0px 11px 11px rgba(36, 97, 11, 0.3);
+    transition: box-shadow 1s;
+}
+
+#second:hover {
+    box-shadow: 8px 14px 12px rgb(231, 186, 186);
+    transition: box-shadow 1s;
+
+}
+
+#third {
+    border: 2px solid rgb(235, 138, 138);
+    border-radius: 13px;
+    margin: 23px;
+    padding: 18px;
+    font-weight: bold;
+    word-spacing: 6px;
+    font-size: large;
+    background-color: rgb(239, 154, 154);
+    background: linear-gradient(3deg, brown, white);
+    box-shadow: 0px 11px 11px rgba(36, 97, 11, 0.3);
+    transition: box-shadow 1s;
+}
+
+#third:hover {
+    box-shadow: 8px 14px 12px rgb(239, 154, 154);
+    transition: box-shadow 1s;
+}
+
+footer {
+    background: linear-gradient(180deg, #d345d3, #452345);
+    color: aliceblue;
+    font-size: x-large;
+    text-align: center;
+    color: rgb(86, 227, 86);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-decoration: underline;
+    word-spacing: 12px;
+    padding: 9px;
+
+}
+
+#button {
+    padding: 12px;
+    border-radius: 50px;
+    background: linear-gradient(18deg, rgb(234, 50, 50), white);
+}
